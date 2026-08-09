@@ -1,0 +1,43 @@
+{
+  "name": "dope-chop-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "mobile": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.112.2",
+    "canvas-confetti": "^1.9.4",
+    "clsx": "^2.1.1",
+    "expo": "~54.0.0",
+    "expo-status-bar": "~1.12.1",
+    "framer-motion": "^11.1.9",
+    "lucide-react": "^0.378.0",
+    "lucide-react-native": "^0.378.0",
+    "next": "^14.2.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-native": "0.74.5",
+    "react-native-svg": "15.2.0",
+    "tailwind-merge": "^2.3.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^20.12.11",
+    "@types/react": "^18.3.2",
+    "@types/react-dom": "^18.3.0",
+    "@types/react-native": "^0.73.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3",
+    "typescript": "^5.4.5"
+  }
+}
